@@ -11,7 +11,7 @@ Birkaç gün boyunca hook üzerine yazılmış makaleleri, postları ve videolar
 | [hooklar/mekanizmalar.md](hooklar/mekanizmalar.md) | Hook'un altındaki 10 mekanizma. Kalıp ezberlemek yerine buradan başla. |
 | [hooklar/x-post.md](hooklar/x-post.md) | X postu için 30 açılış kalıbı: öğret, kanıtla, durdur, etiketle. |
 | [hooklar/youtube-baslik.md](hooklar/youtube-baslik.md) | YouTube başlığı için 7 aile, 40 kalıp ve başlıkta 5 hata. |
-| [hooklar/kisa-video.md](hooklar/kisa-video.md) | Reels, TikTok, Shorts açılışı: ilk yarım saniye kuralı ve 12 kalıp. |
+| [hooklar/kisa-video.md](hooklar/kisa-video.md) | Reels, TikTok, Shorts açılışı: ilk kelimenin zamanlaması ve 12 kalıp. |
 | [kontrol/puanlama.md](kontrol/puanlama.md) | Yazdığın hook'u puanlama: denklem, vaat testi, isim testi, "AI yazmış" işaretleri. |
 | [kontrol/psikoloji.md](kontrol/psikoloji.md) | Kalıpların neden çalıştığı: 8 bilişsel yanlılık, 10 tetikleyici. |
 | [KAYNAKLAR.md](KAYNAKLAR.md) | Her kalıbın geldiği yer: 15 kaynak, link, yazar, tarih ve çekince. |

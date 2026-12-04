@@ -2,15 +2,15 @@
 
 Kısa videoda hook bir cümle değil, ilk bir iki saniye: ilk kelime, ilk kare, ilk hareket.
 
-## İlk yarım saniye kuralı
+## İlk kelimenin zamanlaması
 
-[K12] kaynağı 694 kısa video açılışını ölçmüş. Konuşmayla başlayanların yüzde 81'inde ilk kelime yarım saniye içinde çıkıyor; 228 ölçümde medyan 0,18 saniye.
+[K12] kaynağı 694 açılışı ölçtüğünü, bunların 358'ini yayımladığını bildiriyor. Ölçülen, konuşmayla başlayan açılışların yüzde 81'inde ilk kelime yarım saniye içinde geliyor. Yayımlanan ve zaman bilgisi olan 228 örnekte medyan 0,18 saniye.
 
-Bunun anlamı:
+Bu örneklem, kendi videonda denemek için bir başlangıç noktası verir. Daha erken konuşmanın izlenmeyi artırıp artırmadığını bu ölçümler tek başına göstermez.
 
-- "Selam arkadaşlar, bu videoda" açılışı şekil olarak yanlış. İlk kelime konunun kendisi olmalı.
-- Kayıt başındaki nefesi ve boşluğu kes. Video konuşmanın ortasında başlıyormuş gibi olsun.
-- Uzun videodan kesit çıkarıyorsan kesiti cümlenin ilk hecesinden başlat.
+- Konuşmayla açıyorsan ilk cümlede konuya gir. Anlamı etkilemeyen boşluğu kes ve ilk heceyi koru.
+- Görüntüyle açıyorsan ilk karede sonucu veya eylemi göster. Örneğin bir çizim videosu, bitmiş çizimle başlayıp ardından ilk adıma dönebilir.
+- Benzer videolarda açılışı değiştirerek ilk saniyelerde izleyicinin ne kadarının kaldığına bak.
 
 [K11] aynı şeyi uzun video için söylüyor: ilk 5 saniye, izleyiciye aradığını alacağını kanıtlar. Selamlaşma yok, doğrudan konu.
 
