@@ -1,6 +1,6 @@
 # Kaynaklar
 
-Depodaki her `[K..]` işareti buradaki bir kaynağı gösterir. Görüntülenme ve izlenme sayıları 4 Aralık 2026'da gördüğüm değerler.
+Depodaki her `[K..]` işareti buradaki bir kaynağı gösterir. Görüntülenme ve izlenme sayıları 4 Aralık 2026'da gördüğüm değerler. Kaynaklar konuya göre gruplandı; numaralar okuma sırasını gösterdiği için başlıklar altında sırasız görünebilir.
 
 Önemli: rakamlar ve "şu kadar veri inceledim" türü iddialar yazarların kendi beyanı. Hiçbirini bağımsız olarak doğrulamadım. Kaynakların çoğu ajans, kurs ya da araç satan kişiler; her birinin yanına yazdım.
 
@@ -10,7 +10,7 @@ Depodaki her `[K..]` işareti buradaki bir kaynağı gösterir. Görüntülenme 
 - Link: https://x.com/BuzzMalx/status/2126641168205467809
 - Tür: X postu, 9 görsel. 28 Kasım 2026.
 - İçerik: yazarın "30 milyondan fazla görüntülenme almış postlardan" derlediğini söylediği 58 açılış şablonu; öğret, kanıtla, durdur diye üç kümede. Her şablonun yanında örnek post ve görüntülenmesi var.
-- Çekince: listedeki örneklerin bir kısmı birkaç bin görüntülenmede. Yani tamamı kanıtlı değil, bir derleme.
+- Çekince: listedeki örneklerin bir kısmı birkaç bin görüntülenmede. Yani liste bir derleme; her şablonun arkasında güçlü bir sonuç yok.
 
 ### [K2] Tuan Le: hayran kitlesi kuran 8 bilişsel yanlılık
 - Link: https://x.com/tuanle/status/2128215753988165962
@@ -57,7 +57,7 @@ Depodaki her `[K..]` işareti buradaki bir kaynağı gösterir. Görüntülenme 
 ### [K12] kumard3/viral-hooks-skill
 - Link: https://github.com/kumard3/viral-hooks-skill
 - Tür: GitHub deposu, MIT lisans.
-- İçerik: kısa video hook'u yazan bir Claude skill'i ve 16 niş için ölçülmüş 358 açılış. İlk kelime zamanlaması bulgusu buradan.
+- İçerik: kısa video hook'u yazan bir Claude skill'i. 16 nişte 694 açılış ölçülmüş, en iyi 358'i depoda duruyor. İlk kelime zamanlaması bulgusu buradan.
 - Çekince: bir video kurgu aracının tanıtım projesi. Depoyu kurmadım, yalnız README dosyasını okudum.
 
 ### [K15] "X Content Playbook: 100 Hook Templates"
@@ -73,7 +73,7 @@ Bu depo metin hook'una odaklı. Kapak tarafında okuduklarım ve tek cümlelik �
 ### [K8] Aprilynne Alter: kapakta en sık verilen 6 not
 - Link: https://www.youtube.com/watch?v=KE4zqD0ONDI
 - Tür: YouTube videosu, 9:55. 27 Ağustos 2026.
-- Özet: kapağın alt yarısını kapat, kalan kısım hala konuyu anlatıyor mu; kapak başlık okunmadan da merak üretmeli; 10-15 referans topla ve görüntüyü değil mekanizmayı taşı.
+- Özet: kapağın alt yarısını kapat, kalan kısım hâlâ konuyu anlatıyor mu; kapak başlık okunmadan da merak üretmeli; 10-15 referans topla, görüntüyü kopyalamadan altındaki mekanizmayı taşı.
 
 ### [K9] Kallaway: karşı konulmaz kapak
 - Link: https://www.youtube.com/watch?v=Iqy644uOOqM
@@ -93,7 +93,7 @@ Bu depo metin hook'una odaklı. Kapak tarafında okuduklarım ve tek cümlelik �
 ### [K14] TubeBuddy: 3 kapağın tasarımcı dökümü
 - Link: https://x.com/TubeBuddy/status/2126402948510949663
 - Tür: X postu, 3 görsel. 27 Kasım 2026. Bir kursun tanıtım postu.
-- Özet: her kapağı dört bileşene ayırıyor: duygu, merak, bedel, bağlam, kontrast, otorite ve hikaye arasından.
+- Özet: her kapağı dört bileşene ayırıyor: duygu, merak, bedel, bağlam, kontrast, otorite ve hikâye arasından.
 
 ## Yöntem
 

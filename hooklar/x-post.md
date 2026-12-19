@@ -47,7 +47,7 @@ Kalıplar dört kümede. İlk üç küme (öğret, kanıtla, durdur) [K1] kayna�
 
 ## 4. Etiket: iki kelime, iki nokta, tek hüküm
 
-Şablon değil, giriş etiketi. Postun ilk iki üç kelimesi, iki nokta, ardından tek bir hüküm. [K3] bunlardan 50 tane tutuyor; altı aileye ayrılıyor.
+Bu küme şablondan çok giriş etiketidir. Postun ilk iki üç kelimesi, iki nokta, ardından tek bir hüküm. [K3] bunlardan 50 tane tutuyor; altı aileye ayrılıyor.
 
 | # | Aile | Etiket örneği | Kaynak |
 |---|---|---|---|
@@ -68,5 +68,5 @@ Hepsi [K4] kaynağının iddiası; X'in kendi belgelerinden doğrulanmadı.
 - Yanıt ve postta geçirilen süre, beğeniden daha ağır sayılıyor.
 - İlk bir iki saat postun ne kadar gideceğini belirliyor. Atıp kaybolma, yanıtlarda kal.
 - "Ne düşünüyorsunuz?" ile bitirme.
-- Büyük hesabı değil outlier'ı incele: normalde 2 bin alan küçük hesap 300 bin aldıysa o kitle değil, fikir.
+- Büyük hesaplar yerine outlier'ları incele: normalde 2 bin alan küçük hesap 300 bin aldıysa aradaki fark fikirden gelir.
 - Her posta 3 hook yaz, kendi tıklayacağını tut [K1] [K3].

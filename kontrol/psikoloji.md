@@ -8,7 +8,7 @@ Kalıbı ezberlemek yerine altındaki sebebi bilirsen kendi kalıbını yazarsı
 
 | # | Yanlılık | Özü | Hook'ta kullanımı |
 |---|---|---|---|
-| 1 | Negatiflik | Kötü gidebilecek şey, iyi gidenden çok dikkat çeker. | Zafer başlığını riske çevir: "nasıl kurduk" yerine "neredeyse bitiren hata". Öfke yemi değil, gerçek bedel. |
+| 1 | Negatiflik | Kötü gidebilecek şey, iyi gidenden çok dikkat çeker. | Zafer başlığını riske çevir: "nasıl kurduk" yerine "neredeyse bitiren hata". Bedel gerçek olmalı; uydurma öfke yemi işe yaramaz. |
 | 2 | Çerçeveleme | Aynı gerçek, sunuluşa göre kazanır ya da kaybeder. | Aynı fikri kazanç, kayıp ve ders olarak üç kez yaz. |
 | 3 | Hale etkisi | İlk iyi izlenim geri kalan her şeyin notunu yükseltir. | Açılışta sıra: kanıt, vaat, plan. Kanıt ilk 2 saniyede. |
 | 4 | Emek yanılsaması | İnsan, yapılırken gördüğü işe daha çok değer verir. | Gün, saat ya da deneme sayısını başlığa ya da kapağa koy. |
@@ -23,7 +23,7 @@ Kalıbı ezberlemek yerine altındaki sebebi bilirsen kendi kalıbını yazarsı
 
 merak, yenilik, özenme, kendini görme, sosyal itibar (paylaşan zeki görünür), şaşırtma, tartışma, hayranlık, pratik değer, kimlik.
 
-İyi post bunlardan iki üçünü üst üste koyar. Yazarın kendi verisine göre liste ve çerçeve postları daha çok kaydediliyor, gerçek rakamlı hikaye postları daha çok profil ziyareti getiriyor.
+İyi post bunlardan iki üçünü üst üste koyar. Yazarın kendi verisine göre liste ve çerçeve postları daha çok kaydediliyor, gerçek rakamlı hikâye postları daha çok profil ziyareti getiriyor.
 
 ## Başlık ailelerinin tetikleri
 
@@ -56,7 +56,7 @@ Farklı kaynakların aynı yere çıktığı noktalar:
 1. Bedel ve risk, zaferden iyi tıklanıyor. Şartı: içerik bedeli gerçekten göstermeli [K2] [K6].
 2. Kanıt önce gelir, vaat sonra [K2] [K3].
 3. Aynı fikri 3 sürüm yaz, yabancının duracağını seç [K1] [K2] [K3].
-4. Hook bir vaattir; cevabı olmayan cümle hook değildir [K3].
+4. Hook bir vaattir; vaadi cevaplanmayan cümle durdurmaz [K3].
 5. Kesin rakam (dakika, gün, tutar, yüzde) inandırır [K5] [K3].
 6. Kısa videoda ilk kelime yarım saniyeden önce [K12].
 7. Sıfırdan başlama: outlier bul, iskeletini çıkar, mekanizmayı kendi konuna taşı [K7] [K8] [K4].
