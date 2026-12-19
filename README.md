@@ -24,13 +24,13 @@ Her kalıbın yanında `[K3]` gibi bir işaret var. O numara [KAYNAKLAR.md](KAYN
 2. [Mekanizmalar](hooklar/mekanizmalar.md) içinden fikrine uyan bir iki mekanizma seç.
 3. İlgili dosyadan kalıp al, aynı fikir için 3 farklı hook yaz.
 4. [Puanlama](kontrol/puanlama.md) ile ele, yabancı birinin duracağını tut.
-5. Hook'un verdiği sözü içerikte tut. Tutmuyorsan o hook değil, tıklama yemi.
+5. Hook'un verdiği sözü içerikte tut. Tutulmayan söz tıklama yemidir.
 
 ## Bilmen gerekenler
 
-- **Kalıplar çeviri değil, uyarlama.** Kaynakların neredeyse tamamı İngilizce. Kalıpları Türkçeye kendi cümlelerimle uyarladım, örnekleri kendim yazdım. Özgün listelerin tamamı için kaynak linkine git.
+- **Kalıplar uyarlamadır.** Kaynakların neredeyse tamamı İngilizce. Kalıpları Türkçeye kendi cümlelerimle uyarladım, örnekleri kendim yazdım. Özgün listelerin tamamı için kaynak linkine git.
 - **Rakamlar yazarların kendi beyanı.** "30 milyon görüntülenme", "10.000 outlier inceledim" gibi iddiaları doğrulamadım. Kaynakların çoğu ajans ya da araç satan kişiler; bunu [KAYNAKLAR.md](KAYNAKLAR.md) içinde tek tek yazdım.
-- **Kalıpların raf ömrü var.** Herkes aynı cümleyi kullanınca çalışmaz. Kalıbı değil mekanizmayı öğren.
+- **Kalıpların raf ömrü var.** Herkes aynı cümleyi kullanınca çalışmaz. Kalıbın altındaki mekanizmayı öğren; o eskimiyor.
 - **Birebir çeviri Türkçede yapay durur.** "Feels illegal" ya da "politely begging you" gibi kalıpları olduğu gibi çevirme. Mantığını al, kendi ağzınla söyle.
 
 ## Katkı

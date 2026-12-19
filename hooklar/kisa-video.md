@@ -1,10 +1,10 @@
 # Kısa video açılışı (Reels, TikTok, Shorts)
 
-Kısa videoda hook bir cümle değil, ilk bir iki saniye: ilk kelime, ilk kare, ilk hareket.
+Kısa videoda hook ilk bir iki saniyenin tamamıdır: ilk kelime, ilk kare, ilk hareket.
 
 ## İlk yarım saniye kuralı
 
-[K12] kaynağı 694 kısa video açılışını ölçmüş. Konuşmayla başlayanların yüzde 81'inde ilk kelime yarım saniye içinde çıkıyor; 228 ölçümde medyan 0,18 saniye.
+[K12] kaynağı 16 nişte 694 kısa video açılışını ölçmüş ve en iyi 358'ini depoya koymuş. Konuşmayla başlayanların yüzde 81'inde ilk kelime yarım saniye içinde çıkıyor; depoda zamanlaması olan 228 açılışta medyan 0,18 saniye. Rakamlar kaynağın kendi beyanı; ben yalnız README dosyasını okudum.
 
 Bunun anlamı:
 
@@ -37,8 +37,8 @@ Bunun anlamı:
 | 5 | Davranışı geri söyle | "Çıktıyı kopyalıyorsun, yapıştırıyorsun, hata alıyorsun." | zihin okuma |
 | 6 | Soru | "Ajan gece boyu çalışırsa ne olur?" | merak boşluğu |
 | 7 | Kıyas | "Aynı görev: biri 2 dakika, biri 20." | merak boşluğu |
-| 8 | Sahne | "Sabah kalktım, ajan 14 dosya yazmış." | hikaye girişi |
-| 9 | Etiket | "Bunu yapıyorsan hala acemisin." | etiketleme |
+| 8 | Sahne | "Sabah kalktım, ajan 14 dosya yazmış." | hikâye girişi |
+| 9 | Etiket | "Bunu yapıyorsan hâlâ acemisin." | etiketleme |
 | 10 | Yasak | "Bunu ajana asla yaptırma." | bedel |
 | 11 | Süre vaadi | "30 saniyede göstereyim." | isimli vaat |
 | 12 | Seviye | "Bu, üçüncü seviye. Çoğu kişi birincide." | çerçeve |
@@ -49,4 +49,4 @@ Bunun anlamı:
 
 ## Hazır veri isteyen için
 
-[K12] ücretsiz bir Claude skill'i. İçinde 16 niş için ölçülmüş 358 açılış var; her birinde ilk cümle, hook tipi, ilk kelimenin saniyesi ve kaynak linki duruyor. Veri İngilizce. Ben kurmadım, yalnız README dosyasını okudum.
+[K12] ücretsiz bir Claude skill'i. İçinde 16 nişten seçilmiş 358 açılış var (ölçülen 694 açılışın en iyileri); her birinde ilk cümle, hook tipi, ilk kelimenin saniyesi ve kaynak linki duruyor. Veri İngilizce. Ben kurmadım, yalnız README dosyasını okudum.

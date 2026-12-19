@@ -29,7 +29,7 @@ Yedi aile [K6] kaynağının ayrımı; yazar 100 başlık kalıbını [K5] kendi
 | 5 | [Konu]nun karanlık yüzü | "Otomasyonun karanlık yüzü" |
 | 6 | [Şeyin] gizli maliyeti | "Ucuz modelin gizli maliyeti" |
 | 7 | [Ürün]: kullanmadığın gizli özellikler | "Claude Code: kullanmadığın 7 özellik" |
-| 8 | [Konunun] anlatılmamış hikayesi | "İlk kod ajanının anlatılmamış hikayesi" |
+| 8 | [Konunun] anlatılmamış hikâyesi | "İlk kod ajanının anlatılmamış hikâyesi" |
 
 "Aslında" ve "asıl" kelimeleri, bilinen cevabın eksik olduğunu ima eder. Tek kelimeyle iş görür.
 
@@ -68,7 +68,7 @@ Uzun süre ya da gerçek para, işi ciddiye aldığını gösterir. "Olan bu" so
 |---|---|---|
 | 24 | [Alışkanlığı] bırak (yerine bunu yap) | "Uzun prompt yazmayı bırak (yerine bunu yap)" |
 | 25 | [Konu]da 1 numaralı hata | "Ajan kurarken yapılan 1 numaralı hata" |
-| 26 | Hala [şeyi] yapamamanın nedeni | "Ajanın hala saçmalamasının nedeni" |
+| 26 | Hâlâ [şeyi] yapamamanın nedeni | "Ajanın hâlâ saçmalamasının nedeni" |
 | 27 | [Ürünü] almadan önce bunu izle | "Bu aboneliği almadan önce bunu izle" |
 | 28 | [Şeyin] yüzde [N]'ini boşa harcıyorsun | "Bağlam pencerenin yarısını boşa harcıyorsun" |
 | 29 | Artık parana değmeyen [N] şey | "Artık parana değmeyen 5 AI aracı" |
@@ -82,8 +82,8 @@ Dikkat çeken ayrıntı: en iyi örnekte çözüm başlığın içinde, parantez
 |---|---|---|
 | 31 | [Kategori]nin 7 seviyesi | "Ajan kullanmanın 7 seviyesi" |
 | 32 | Her [kategori], en kötüden en iyiye | "Her kod ajanı, en kötüden en iyiye" |
-| 33 | [A] mı [B] mi: [yıl]da hangisi | "Claude Code mu Codex mi: hangisi" |
-| 34 | [Şey] hala değer mi? | "Bu abonelik hala değer mi?" |
+| 33 | [A] mı [B] mi: [yıl]da hangisi | "Claude Code mu Codex mi: 2027'de hangisi" |
+| 34 | [Şey] hâlâ değer mi? | "Bu abonelik hâlâ değer mi?" |
 
 Seviye kalıbında izleyici kendini bir basamağa koyar. Sıralamada herkes en az bir sıraya itiraz eder; yorumlar oradan gelir.
 

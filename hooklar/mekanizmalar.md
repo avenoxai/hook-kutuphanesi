@@ -1,8 +1,8 @@
 # Hook'un altındaki 10 mekanizma
 
-Kalıplar eskir, mekanizmalar eskimez. Bir hook'un durdurmasının sebebi cümlenin kendisi değil, okurda tetiklediği şey. Önce mekanizmayı seç, cümleyi sonra kur.
+Kalıplar zamanla eskir; altlarındaki mekanizmalar kalır. Okuru durduran, hook'un onda tetiklediği şeydir. Önce mekanizmayı seç, cümleyi sonra kur.
 
-Kümeleme [K15] ve [K4] kaynaklarından, eşleştiği yanlılıklar [K2] kaynağından. Örnek cümleleri ben yazdım.
+Kümeleme [K15] ve [K4] kaynaklarından. [K15]'in sahibini henüz bulamadım; mekanizma adları sahibi bilinmeyen bir görselden geliyor, ayrıntı [KAYNAKLAR.md](../KAYNAKLAR.md) içinde. Eşleştiği yanlılıklar [K2] kaynağından. Örnek cümleleri ben yazdım.
 
 | # | Mekanizma | Ne yapıyor | Örnek | Kaynak |
 |---|---|---|---|---|
@@ -12,8 +12,8 @@ Kümeleme [K15] ve [K4] kaynaklarından, eşleştiği yanlılıklar [K2] kaynağ
 | 4 | İsimli vaat | Soruna isim koyar, çözüm için bir mekanizma vaat eder. | "Buna bağlam çürümesi deniyor. Düzeltmesi iki satır." | [K15] |
 | 5 | Ters hüküm | Herkesin tekrarladığı tavsiyenin tersini söyler. | "Daha uzun prompt daha iyi sonuç vermiyor." | [K15] [K4] |
 | 6 | Merak boşluğu | Bir şeyin var olduğunu söyler, ne olduğunu söylemez. | "Bu ayarı kapalı tutan herkes aynı hatayı alıyor." | [K15] [K4] [K7] |
-| 7 | Etiketleme | Okura bir kimlik verir. Kabul eden de reddeden de okur. | "Hala her şeyi elle kopyalıyorsan sen kullanıcısın, operatör değilsin." | [K15] [K2] |
-| 8 | Hikaye girişi | Tek cümlelik kişisel sahne. Devamı merak ettirir. | "Geçen ay bir ajanı gece açık unuttum." | [K15] |
+| 7 | Etiketleme | Okura bir kimlik verir. Kabul eden de reddeden de okur. | "Hâlâ her şeyi elle kopyalıyorsan sen kullanıcısın, operatör değilsin." | [K15] [K2] |
+| 8 | Hikâye girişi | Tek cümlelik kişisel sahne. Devamı merak ettirir. | "Geçen ay bir ajanı gece açık unuttum." | [K15] |
 | 9 | Çerçeve | Konuyu seviyeye, merdivene, isimli yönteme çevirir. Okur kendini bir basamağa koyar. | "Ajan kullanmanın 5 seviyesi var. Çoğu kişi ikincide kalıyor." | [K15] [K6] |
 | 10 | Bedel | Beklemenin ya da yanlış yapmanın maliyetini gösterir. | "Bunu yapmadığın her hafta aynı işi iki kez yapıyorsun." | [K15] [K2] [K4] |
 

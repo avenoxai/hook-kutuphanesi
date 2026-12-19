@@ -10,7 +10,7 @@ Hook bir vaattir. Okura "devamına bakarsam ne alacağım" sorusunun cevabını 
 
 > Vaat ne? Basarsam ne alacağım?
 
-Cevap yoksa elindeki hook değil, yalnızca bir cümle.
+Cevap yoksa elinde yalnızca bir cümle var.
 
 ## 2. Denklem
 
@@ -33,11 +33,11 @@ Dört soruluk hızlı kapı: **kime, ne alacak, niye ben, ne kadar kolay.**
 
 ## 3. İsim testi
 
-Adını ve fotoğrafını kapat. Yazının senin olduğu anlaşılıyor mu? Rakibinin adını koyunca cümle hala tutuyorsa fazla genel [K2] [K3] [K4].
+Adını ve fotoğrafını kapat. Yazının senin olduğu anlaşılıyor mu? Rakibinin adını koyunca cümle hâlâ tutuyorsa fazla genel [K2] [K3] [K4].
 
-Çaresi: yalnız kendi yaşadığından çıkan içgörüyü yaz, kendi terimlerini kullan, postun içine kendi hikayeni koy.
+Çaresi: yalnız kendi yaşadığından çıkan içgörüyü yaz, kendi terimlerini kullan, postun içine kendi hikâyeni koy.
 
-Not: bu test üç kaynakta da geçiyor ama üçü de aynı çevreden. Üç bağımsız kanıt değil, yayılmış tek fikir.
+Not: bu test üç kaynakta da geçiyor ama üçü de aynı çevreden. Bu yüzden onu üç bağımsız kanıt saymıyorum; aynı fikrin yayılmış hali.
 
 ## 4. "AI yazmış" işaretleri
 
@@ -89,4 +89,4 @@ Yabancı birinin duracağını seç. [K1] de aynı şeyi söylüyor: 3 sürüm y
 
 ## Tıklama yemi nerede başlar
 
-Hook'un verdiği sözü içerik tutmuyorsa. Güçlü hook yem değildir; tutulmayan söz yemdir [K9].
+Hook'un verdiği sözü içerik tutmuyorsa. Hook ne kadar güçlü olursa olsun, yemi yapan tutulmayan sözdür [K9].
